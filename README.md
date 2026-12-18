@@ -16,7 +16,7 @@ Hi! I'm **Sneha**, a Computer Science Engineering student who enjoys
 learning programming and building projects.
 
 - 🎓 B.Tech Computer Science Engineering Student
-- 💻 Comfortable with HTML, CSS, JavaScript & Python
+- 💻 Comfortable with HTML, CSS, JavaScript, Python & React
 - 🤖 Currently learning Machine Learning
 - 🌐 Interested in Web Development
 - 🚀 Love turning ideas into practical projects
@@ -28,8 +28,8 @@ learning programming and building projects.
 
 | 💻 Programming | 🌐 Web Development | 🤖 Currently Learning |
 |:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=c,cpp,python" /> | <img src="https://skillicons.dev/icons?i=html,css,js" /> | **Machine Learning** |
-| C • C++ • Python | HTML • CSS • JavaScript | ML Fundamentals |
+| <img src="https://skillicons.dev/icons?i=python" /> | <img src="https://skillicons.dev/icons?i=html,css,js,react" /> | **Machine Learning** |
+| Python | HTML • CSS • JavaScript • React | ML Fundamentals |
 
 ---
 
