@@ -16,7 +16,7 @@ Hi! I'm **Sneha**, a Computer Science Engineering student who enjoys
 learning programming and building projects.
 
 - 🎓 B.Tech Computer Science Engineering Student
-- 💻 Comfortable with C, C++, HTML, CSS, JavaScript & Python
+- 💻 Comfortable with HTML, CSS, JavaScript & Python
 - 🤖 Currently learning Machine Learning
 - 🌐 Interested in Web Development
 - 🚀 Love turning ideas into practical projects
